@@ -214,6 +214,14 @@ Please follow the [Conventional Commits](https://www.conventionalcommits.org/) s
 
 ---
 
+## Troubleshooting
+
+- **Server fails to start:** Ensure your virtual environment is activated and `uvicorn` is installed.
+- **Database connection error:** Verify PostgreSQL is running and your `.env` connection string is correct.
+- **404 Errors:** Verify that the API route is correctly defined or refer to the `public/404.html` fallback page for static assets.
+
+---
+
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
